@@ -24,7 +24,7 @@
 
   <header>
     <h1><span aria-hidden="true">🐨</span> Matthieu François</h1>
-    <p class="title">Data Scientist · Futur Docteur en informatique (soutenance en 2027)</p>
+    <p class="title">Data Scientist</p>
     <p class="intro">
       Data scientist avec une spécialisation en Traitement Automatique du Langage :
       3 ans en entreprise puis doctorat interdisciplinaire au CNRS, en lien direct avec des chercheurs non spécialistes de la donnée.
@@ -83,6 +83,7 @@
       </summary>
       <p class="org">Laboratoire TREE, Université de Pau et des Pays de l'Adour</p>
       <p class="org">& Laboratoire LIUM équipe LST, Université du Mans</p>
+      <p>Thèse interdisciplinaire sur l'analyse des discours autour des technologies utilisées comme solution pour la transition énergétique. Chaire REASONS.</p>
       <ul>
         <li>Interface entre informatique et géographie : traduction de questions de recherche en méthodes d'apprentissage automatique, restitution des résultats et applications d'exploration des données.</li>
         <li><strong>Classification multilabel</strong> de discours malgré une annotation coûteuse et des classes déséquilibrées (apprentissage actif).</li>
@@ -163,45 +164,21 @@
         <summary><span class="me">M. François</span>, L. Triquet, P. Gay, N. Dugué, B. Auvet, X. Arnauld de Sartre.
           <span lang="en">Leveraging research assistants through semi-supervised sample selection to enhance expert labeling</span>.
           <span class="venue">IEEE CBMI, 2026.</span></summary>
-        <p class="abstract">Les annotations humaines sont essentielles pour entraîner ou évaluer des systèmes de classification de textes.
-          Cet article traite d'un double défi : (i) un démarrage à froid, qui rend les techniques classiques d'apprentissage actif
-          inefficaces, surtout lorsque la distribution des étiquettes est inconnue et déséquilibrée, et (ii) des classes complexes
-          qui demandent un temps d'annotation coûteux à un expert. Nous combinons des méthodes non supervisées et supervisées,
-          et nous nous appuyons sur une exploration humaine moins coûteuse réalisée par des assistants de recherche.
-          Les expériences, menées dans un projet interdisciplinaire de catégorisation multilabel et multiplateforme de discours
-          sur les réseaux sociaux, montrent les bénéfices pratiques de l'approche : meilleure distribution des étiquettes,
-          meilleure connaissance du corpus et meilleures performances du classifieur supervisé obtenu.</p>
+        <p class="abstract">Les annotations humaines sont essentielles pour entraîner ou évaluer les systèmes de classification de textes. Cet article examine le cas où ce processus est confronté à un double défi : (i) un problème de cold-start, qui rend inefficaces les techniques standard d’apprentissage actif, en particulier lorsque la distribution des étiquettes est inconnue et déséquilibrée, et (ii) des classes d’étiquettes complexes qui nécessitent un temps d’annotation important de la part d’un expert humain. Nous décrivons comment relever ce défi en combinant des méthodes non supervisées et supervisées, et en tirant parti d’une exploration humaine plus abordable réalisée par des assistants de recherche. Pour valider ces choix, nous présentons des expériences menées dans le cadre d’un projet interdisciplinaire consacré à la catégorisation multilabel et multiplateforme des discours sur les réseaux sociaux. Les résultats démontrent les avantages pratiques de nos approches, avec une amélioration de la répartition des étiquettes, une meilleure connaissance du corpus et de meilleures performances du classificateur supervisé obtenu.</p>
           <a href="https://hal.science/hal-05719306v1/file/CBMI2026.pdf">Lire l'article</a></p>
       </details></li>
       <li><details>
         <summary><span class="me">M. François</span>, P. Gay, N. Dugué, B. Auvet, X. Arnauld de Sartre.
           <span lang="en">Taxonomy-driven annotation of energy transition debates: corpus construction and classifier benchmarking</span>.
           <span class="venue">Procedia Computer Science, vol. 292, 2026.</span></summary>
-        <p class="abstract">Les réseaux sociaux sont un lieu important de controverses : les analyser par classification automatique est essentiel
-          pour comprendre les discours autour des technologies de transition. Nous construisons un modèle de classification multilabel
-          à partir d'une catégorisation exhaustive des discours, récemment établie par des chercheurs en sciences sociales,
-          appliquée à des données collectées sur plusieurs plateformes à propos des technologies hydrogène pour la transition énergétique.
-          Cette catégorisation couvre différents types de prise de parole et une sémantique propre à chaque étiquette,
-          ce qui rend l'entraînement difficile et coûteux. Après avoir constitué un corpus de débats sur l'hydrogène par apprentissage actif,
-          nous comparons plusieurs modèles en fine-tuning, zero-shot et few-shot. Nous montrons les compromis entre annotation,
-          coût de calcul et performance : avec moins de 100 exemples annotés, les LLM sont les meilleurs, tandis qu'avec un budget
-          plus élevé, les modèles de type BERT l'emportent. L'apprentissage actif a permis de découvrir des types de contenus
-          qu'une sélection aléatoire aurait manqués, sans que cet effet soit assez fort pour influencer l'entraînement du modèle.
-          Ce travail éclaire les difficultés pratiques d'un projet de classification multilabel complexe mené en équipe interdisciplinaire.</p>
+        <p class="abstract">Les réseaux sociaux constituent un espace important où sont débattues les controverses ; à ce titre, leur analyse par le biais d’une classification automatique des contenus revêt une importance capitale pour comprendre les discours entourant les technologies de transition. Nos travaux visent à créer un modèle de classification de texte multi-étiquettes à partir d’une catégorisation exhaustive des discours récemment élaborée par des chercheurs en sciences sociales. Dans cet article, nous exploitons cette catégorisation en utilisant un ensemble de données issues de plusieurs plateformes de réseaux sociaux concernant l’utilisation des technologies à base d’hydrogène pour la transition énergétique. Comme cette catégorisation couvre différents types d’énoncés et présente des nuances sémantiques différentes pour chaque étiquette, l’entraînement d’un classificateur s’avère extrêmement difficile et coûteux.  En utilisant l’apprentissage actif pour créer un corpus de débats sur l’hydrogène, nous comparons plusieurs modèles de classification dans des contextes de fine-tuning, de zero-shot et de few-shot. Nous mettons en évidence les compromis entre l’annotation, le coût de calcul et les performances de classification : pour un budget d’annotation réduit (moins de 100 échantillons), les modèles LLM (modèles de langage à grande échelle) obtiennent les meilleures performances, tandis qu’avec un budget d’annotation plus élevé, ce sont les modèles standard de type BERT qui s’avèrent les plus performants. Nous montrons également que l’apprentissage actif a permis de découvrir certains types de contenus qui auraient été omis avec une sélection aléatoire seule. Cependant, cet impact n’était pas suffisamment fort pour influencer l’entraînement de notre modèle de classification. Dans l’ensemble, ce travail met en lumière les défis pratiques liés à la résolution de projets complexes de classification multi-étiquettes dans un contexte interdisciplinaire.</p>
           <a href="https://www.sciencedirect.com/science/article/pii/S1877050926033405/pdf?md5=05fa66d14ba726e3a3826dafa0fe3b3e&pid=1-s2.0-S1877050926033405-main.pdf">Lire l'article</a></p>
       </details></li>
       <li><details>
         <summary><span class="me">M. François</span>, P. Gay.
           <span lang="en">Active learning with few shot learning for crisis management</span>.
-          <span class="venue">CBMI, 2023.</span></summary>
-        <p class="abstract">Les applications concrètes de l'apprentissage automatique demandent d'entraîner rapidement des modèles avec peu
-          d'annotations sur des domaines spécifiques. La gestion de crise en fait partie : extraire des informations utiles de
-          données massives, notamment issues des réseaux sociaux, aide à la décision. Nous étudions si ce problème peut être résolu
-          en combinant une stratégie d'apprentissage actif et le few-shot learning permis par les modèles de langue récents.
-          Le few-shot fondé sur les K plus proches voisins et le Core-set glouton obtiennent les meilleures performances avec très peu
-          de données, mais une stratégie d'apprentissage actif fondée sur le fine-tuning d'un modèle DistilBERT devient la meilleure
-          à mesure que les exemples s'accumulent, tout en restant sous la centaine d'exemples par classe. La méthode few-shot reste
-          toutefois bien moins coûteuse en calcul. Ces résultats sont obtenus sur des données Twitter du jeu de données public CrisisMMD.</p>
+          <span class="venue">IEEE CBMI, 2023.</span></summary>
+        <p class="abstract">Les applications pratiques de l'apprentissage automatique nécessitent un entraînement rapide des modèles à partir d'un nombre restreint d'annotations dans des domaines spécifiques. Parmi celles-ci, la gestion de crise revêt une importance capitale pour étayer la prise de décision en extrayant des informations utiles à partir d'ensembles de données massifs. L'analyse des réseaux sociaux, en particulier, est un sujet très présent dans ce domaine. Dans cet article, nous cherchons à déterminer si ce problème peut être résolu en combinant une stratégie d'apprentissage actif et le paradigme de l'apprentissage "few-shot", rendu possible par les modèles linguistiques récents. Nous constatons que, bien que l’apprentissage "few-shot" basé sur les K plus proches voisins et la méthode "greedy Core-set" obtiennent des performances supérieures avec un très faible nombre de données, une stratégie d’apprentissage actif reposant sur le réglage fin d’un modèle Distillbert offre les meilleures performances à mesure que le nombre de points observés augmente, tout en restant dans une fourchette inférieure à une centaine de points par classe. Toutefois, la charge de calcul de la méthode basée sur l’apprentissage "few-shot" est généralement bien moindre. Ces résultats ont été obtenus grâce à des expériences menées sur des données Twitter à l’aide de l’ensemble de données public CrisisMMD.</p>
           <a href="https://dl.acm.org/doi/pdf/10.1145/3617233.3617278">Lire l'article</a></p>
       </details></li>
       <li><details>
