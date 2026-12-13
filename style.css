@@ -1,0 +1,212 @@
+/* =============================================================================
+   Site CV de Matthieu François : une seule feuille de style pour tout le site.
+   Même identité que le CV PDF : Crimson Text (titres), Inter (texte),
+   bleu pétrole comme unique couleur d'accent.
+   ========================================================================== */
+
+:root {
+  --accent: #1d5c63;
+  --accent-dark: #14434a;
+  --ink: #111;
+  --muted: #5b6470;
+  --rule: #d6e3e4;
+  --bg: #fff;
+  --font-display: "Crimson Text", Georgia, serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+/* Mode sombre automatique, selon le réglage de l'ordinateur ou du téléphone. */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --accent: #6fb3ba;
+    --accent-dark: #9fd0d5;
+    --ink: #e8eaed;
+    --muted: #9aa3ad;
+    --rule: #2c3a3c;
+    --bg: #15191b;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html { font-size: 17px; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  line-height: 1.6;
+}
+
+main {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem 4rem;
+}
+
+/* ---------- Barre du haut : choix de la langue --------------------------- */
+.topbar {
+  font-size: 0.85rem;
+  margin-bottom: 2.5rem;
+}
+.topbar .lang a { color: var(--muted); text-decoration: none; }
+.topbar .lang a[aria-current="page"] { color: var(--ink); font-weight: 600; }
+.topbar .lang a:hover { color: var(--accent); }
+
+/* ---------- En-tête ------------------------------------------------------- */
+h1 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 2.6rem;
+  line-height: 1.1;
+  margin: 0;
+}
+.title {
+  color: var(--accent);
+  font-size: 1.1rem;
+  font-weight: 500;
+  margin: 0.4rem 0 1.2rem;
+}
+.intro { margin: 0 0 1.2rem; }
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.2rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  font-size: 0.92rem;
+}
+
+/* ---------- Sections ------------------------------------------------------ */
+h2 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.35rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent);
+  border-bottom: 1px solid var(--rule);
+  padding-bottom: 0.2rem;
+  margin: 2.8rem 0 1rem;
+}
+
+h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.entry { margin: 0 0 1.3rem; }
+.entry-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+}
+.date {
+  color: var(--muted);
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+.org {
+  color: var(--muted);
+  font-style: italic;
+  margin: 0;
+}
+.entry ul { margin: 0.35rem 0 0; padding-left: 1.1rem; }
+.entry li { margin: 0.15rem 0; }
+.entry li::marker { color: var(--accent); }
+
+/* Expériences repliables (<details>) : un triangle devant l'intitulé. */
+summary { display: block; cursor: pointer; list-style: none; }
+summary::-webkit-details-marker { display: none; }
+/* --indent : largeur du triangle, et décalage du contenu déplié
+   pour qu'il commence sous le texte du titre et non sous le triangle. */
+details.entry { --indent: 1.2em; }
+summary h3 { padding-left: var(--indent); }
+summary h3::before {
+  content: "▸";
+  color: var(--accent);
+  display: inline-block;
+  width: var(--indent);
+  margin-left: calc(-1 * var(--indent));
+  transition: transform 0.15s;
+}
+details[open] summary h3::before { transform: rotate(90deg); transform-origin: 0.3em 50%; }
+summary:hover h3, summary:focus-visible h3 { color: var(--accent); }
+details.entry > :not(summary) { margin-left: var(--indent); }
+
+/* Publications avec résumé : « ▸ résumé » après la référence. */
+.pubs summary::after { content: " ▸ résumé"; color: var(--accent); font-size: 0.85rem; }
+.pubs details[open] summary::after { content: " ▾ résumé"; }
+.abstract { color: var(--muted); font-size: 0.92rem; margin: 0.4rem 0 0; }
+
+/* Sommaire : une ligne sous l'en-tête, ou fixé dans la marge gauche
+   quand l'écran est assez large. */
+.toc {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 1.2rem;
+  margin-top: 1.5rem;
+  font-size: 0.85rem;
+}
+.toc a { color: var(--muted); text-decoration: none; }
+.toc a:hover { color: var(--accent); }
+@media (min-width: 72rem) {
+  .toc {
+    position: fixed;
+    top: 6rem;
+    left: calc(50% - 22rem - 10rem);
+    flex-direction: column;
+    margin: 0;
+  }
+}
+section { scroll-margin-top: 1rem; }
+
+/* Expériences résumées sur une ligne. */
+.compact { list-style: none; padding: 0; margin: 0.5rem 0 0; }
+.compact li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.2rem 0;
+}
+
+/* Compétences et listes « libellé : contenu ». */
+dl.kv { margin: 0; }
+dl.kv dt { font-weight: 600; color: var(--accent); }
+dl.kv dd { margin: 0 0 0.6rem; }
+
+/* Publications. */
+ol.pubs { padding-left: 1.3rem; }
+ol.pubs li { margin: 0 0 0.8rem; }
+.pubs .venue { color: var(--muted); }
+.me { font-weight: 600; }
+
+.hl { font-weight: 600; color: var(--accent-dark); }
+.note { color: var(--muted); font-size: 0.9rem; }
+
+a { color: var(--accent); text-underline-offset: 0.15em; }
+
+footer {
+  margin-top: 3.5rem;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+/* Petits écrans : les dates passent sous l'intitulé. */
+@media (max-width: 34rem) {
+  html { font-size: 16px; }
+  h1 { font-size: 2.1rem; }
+  .entry-head, .compact li { flex-direction: column; gap: 0; }
+  summary .date { padding-left: var(--indent); }
+}
+
+/* Impression : noir sur blanc, sans la barre du haut. */
+@media print {
+  .topbar, .toc { display: none; }
+  body { color: #000; background: #fff; }
+}

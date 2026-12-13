@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Matthieu François – Data Scientist</title>
+  <meta name="description" content="Data scientist spécialisé en traitement automatique du langage (NLP), docteur en informatique. Expérience en entreprise et en recherche interdisciplinaire.">
+  <link rel="alternate" hreflang="en" href="en/simple/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:wght@600&family=Inter:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <!-- Icône d'onglet : l'emoji koala, dessiné en SVG (pas de fichier image à gérer). -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐨</text></svg>">
+  <!-- Compteur de visites (sans cookie) : statistiques sur 493macron.goatcounter.com -->
+  <script data-goatcounter="https://493macron.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<main>
+
+  <nav class="topbar" aria-label="Langue">
+    <span class="lang"><a href="./" aria-current="page">FR</a> · <a href="en/simple/" hreflang="en">EN</a></span>
+  </nav>
+
+  <header>
+    <h1><span aria-hidden="true">🐨</span> Matthieu François</h1>
+    <p class="title">Data Scientist · Futur Docteur en informatique (soutenance en 2027)</p>
+    <p class="intro">
+      Data scientist avec une spécialisation en Traitement Automatique du Langage :
+      3 ans en entreprise puis doctorat interdisciplinaire au CNRS, en lien direct avec des chercheurs non spécialistes de la donnée.
+      Sensibilité pour l'open source et la science ouverte, curieux et accessible.
+    </p>
+    <ul class="links">
+      <li><a href="files/cv-matthieu-francois-fr.pdf">CV (PDF)</a></li>
+      <li><a href="https://github.com/MatFrancois">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/matthieufrançois">LinkedIn</a></li>
+      <li><a href="https://scholar.google.com/citations?user=Djb5t-IAAAAJ&hl=fr">Google Scholar</a></li>
+    </ul>
+  </header>
+
+  <!-- Sommaire : dans la marge gauche sur grand écran, sous l'en-tête sinon. -->
+  <nav class="toc" aria-label="Sommaire">
+    <a href="#projets">Projets</a>
+    <a href="#experience">Expérience</a>
+    <a href="#publications">Publications</a>
+    <a href="#enseignement">Enseignement</a>
+    <a href="#competences">Compétences</a>
+    <a href="#formation">Formation</a>
+  </nav>
+
+  <section id="projets">
+    <h2>Projets</h2>
+    <article class="entry">
+      <div class="entry-head">
+        <h3><span aria-hidden="true">🏔️</span> <a href="https://matfrancois.github.io/opotopo/">Opotopo</a></h3>
+        <span class="date">2026 · projet personnel</span>
+      </div>
+      <p>Explorateur simplifié de randonnées, principalement pyrénéennes, avec des filtres par région, dénivelé, durée ou équipement. Chaque itinéraire reçoit une note calculée par analyse de sentiment multilingue de ses commentaires.</p>
+    </article>
+    <article class="entry">
+      <div class="entry-head">
+        <h3><a href="https://github.com/MatFrancois/4subjectsform">4subjectsform</a> et <a href="https://github.com/MatFrancois/social_computing">social_computing</a></h3>
+        <span class="date">2021 – 2023 · Green AI</span>
+      </div>
+      <p>Travaux pour mieux comprendre le débat public en ligne.</p>
+    </article>
+    <article class="entry">
+      <div class="entry-head">
+        <h3><a href="https://gitlab.com/MatFrancois/hotel_monitoring">hotel_monitoring</a></h3>
+        <span class="date">2020 · projet personnel</span>
+      </div>
+      <p>Outil de scraping quotidien : les données sont stockées dans une base puis publiées automatiquement dans un tableau de bord. Selenium, sur un Raspberry Pi 4.</p>
+    </article>
+  </section>
+
+  <section id="experience">
+    <h2>Expérience</h2>
+
+    <details class="entry" open>
+      <summary class="entry-head">
+        <h3>Doctorant en Sociologie Computationnelle (Informatique appliquée en SHS), CNRS</h3>
+        <span class="date">03/2024 – en cours</span>
+      </summary>
+      <p class="org">Laboratoire TREE, Université de Pau et des Pays de l'Adour</p>
+      <p class="org">& Laboratoire LIUM équipe LST, Université du Mans</p>
+      <ul>
+        <li>Interface entre informatique et géographie : traduction de questions de recherche en méthodes d'apprentissage automatique, restitution des résultats et applications d'exploration des données.</li>
+        <li><strong>Classification multilabel</strong> de discours malgré une annotation coûteuse et des classes déséquilibrées (apprentissage actif).</li>
+        <li>Chaîne de collecte, de stockage et d'annotation (Python, Elasticsearch) : <span class="hl">plus de 10 millions de publications</span>.</li>
+      </ul>
+    </details>
+
+    <details class="entry">
+      <summary class="entry-head">
+        <h3>Ingénieur de recherche</h3>
+        <span class="date">06/2021 – 09/2023</span>
+      </summary>
+      <p class="org">Chaire <a href="https://greenai-uppa.github.io/">Green AI</a> (UPPA) pour Altanoveo, Pau</p>
+      <ul>
+        <li>Extraction automatique d'informations dans des textes pour l'<strong>analyse de flux d'information</strong> en gestion de crises.</li>
+        <li>Contribution au développement d'un optimiseur bayésien <strong>sans rétropropagation</strong>.</li>
+        <li>Travaux sur le débat public en ligne (voir <a href="#projets">projets</a>).</li>
+        <li>Détection de communautés et reconnaissance de la parole.</li>
+        <li>Développement d'applications de visualisation (Flask, Streamlit).</li>
+      </ul>
+    </details>
+
+    <details class="entry">
+      <summary class="entry-head">
+        <h3>Data Engineer Big Data</h3>
+        <span class="date">01/2021 – 06/2021</span>
+      </summary>
+      <p class="org">Astek pour La Banque Postale, Bordeaux</p>
+      <ul>
+        <li>Gestion de l'ingestion, de l'accessibilité et de l'utilisation de données massives.</li>
+      </ul>
+    </details>
+
+    <details class="entry">
+      <summary class="entry-head">
+        <h3>Data Scientist, stage</h3>
+        <span class="date">03/2020 – 08/2020</span>
+      </summary>
+      <p class="org">Alten pour Airbus, Toulouse</p>
+      <p>Création et enrichissement d'une ontologie à partir de texte libre sur la qualité chez Airbus, pour mieux connaître le domaine et donner plus de profondeur aux données.</p>
+      <ul>
+        <li>Reconnaissance d'entités nommées et parsing pour la construction semi-automatique d'ontologies.</li>
+      </ul>
+    </details>
+
+    <details class="entry">
+      <summary class="entry-head">
+        <h3>Data Scientist</h3>
+        <span class="date">05/2019 – 02/2020</span>
+      </summary>
+      <p class="org">Bimedia, La Roche-sur-Yon</p>
+      <p>Stage de 3 mois puis CDD : Exploitation des données clients pour établir des échantillons représentatifs, modéliser et prédire des KPIs.</p>
+      <ul>
+        <li>Réduction de dimension et clustering (analyse factorielle).</li>
+        <li>Modélisation « boîte blanche » d'indicateurs de performance des clients.</li>
+        <li>Représentation cartographique des données clients (SIG).</li>
+      </ul>
+    </details>
+
+    <details class="entry">
+      <summary class="entry-head">
+        <h3>Statisticien, stage</h3>
+        <span class="date">04/2017 – 06/2017</span>
+      </summary>
+      <p class="org">SBIM, Hôpital Saint-Louis, Inserm, Paris</p>
+      <p>Analyse de questionnaires de patients atteints de troubles bipolaires.</p>
+      <ul>
+        <li>Analyses des correspondances multiples et factorielle multiple, pour résumer les questionnaires en regroupant les variables plutôt qu'en les traitant une par une.</li>
+        <li>Classification ascendante hiérarchique pour identifier des catégories de troubles bipolaires.</li>
+      </ul>
+    </details>
+  </section>
+
+  <section id="publications">
+    <h2>Publications</h2>
+    <ol class="pubs" reversed>
+      <li><details>
+        <summary><span class="me">M. François</span>, L. Triquet, P. Gay, N. Dugué, B. Auvet, X. Arnauld de Sartre.
+          <span lang="en">Leveraging research assistants through semi-supervised sample selection to enhance expert labeling</span>.
+          <span class="venue">IEEE CBMI, 2026.</span></summary>
+        <p class="abstract">Les annotations humaines sont essentielles pour entraîner ou évaluer des systèmes de classification de textes.
+          Cet article traite d'un double défi : (i) un démarrage à froid, qui rend les techniques classiques d'apprentissage actif
+          inefficaces, surtout lorsque la distribution des étiquettes est inconnue et déséquilibrée, et (ii) des classes complexes
+          qui demandent un temps d'annotation coûteux à un expert. Nous combinons des méthodes non supervisées et supervisées,
+          et nous nous appuyons sur une exploration humaine moins coûteuse réalisée par des assistants de recherche.
+          Les expériences, menées dans un projet interdisciplinaire de catégorisation multilabel et multiplateforme de discours
+          sur les réseaux sociaux, montrent les bénéfices pratiques de l'approche : meilleure distribution des étiquettes,
+          meilleure connaissance du corpus et meilleures performances du classifieur supervisé obtenu.</p>
+          <a href="https://hal.science/hal-05719306v1/file/CBMI2026.pdf">Lire l'article</a></p>
+      </details></li>
+      <li><details>
+        <summary><span class="me">M. François</span>, P. Gay, N. Dugué, B. Auvet, X. Arnauld de Sartre.
+          <span lang="en">Taxonomy-driven annotation of energy transition debates: corpus construction and classifier benchmarking</span>.
+          <span class="venue">Procedia Computer Science, vol. 292, 2026.</span></summary>
+        <p class="abstract">Les réseaux sociaux sont un lieu important de controverses : les analyser par classification automatique est essentiel
+          pour comprendre les discours autour des technologies de transition. Nous construisons un modèle de classification multilabel
+          à partir d'une catégorisation exhaustive des discours, récemment établie par des chercheurs en sciences sociales,
+          appliquée à des données collectées sur plusieurs plateformes à propos des technologies hydrogène pour la transition énergétique.
+          Cette catégorisation couvre différents types de prise de parole et une sémantique propre à chaque étiquette,
+          ce qui rend l'entraînement difficile et coûteux. Après avoir constitué un corpus de débats sur l'hydrogène par apprentissage actif,
+          nous comparons plusieurs modèles en fine-tuning, zero-shot et few-shot. Nous montrons les compromis entre annotation,
+          coût de calcul et performance : avec moins de 100 exemples annotés, les LLM sont les meilleurs, tandis qu'avec un budget
+          plus élevé, les modèles de type BERT l'emportent. L'apprentissage actif a permis de découvrir des types de contenus
+          qu'une sélection aléatoire aurait manqués, sans que cet effet soit assez fort pour influencer l'entraînement du modèle.
+          Ce travail éclaire les difficultés pratiques d'un projet de classification multilabel complexe mené en équipe interdisciplinaire.</p>
+          <a href="https://www.sciencedirect.com/science/article/pii/S1877050926033405/pdf?md5=05fa66d14ba726e3a3826dafa0fe3b3e&pid=1-s2.0-S1877050926033405-main.pdf">Lire l'article</a></p>
+      </details></li>
+      <li><details>
+        <summary><span class="me">M. François</span>, P. Gay.
+          <span lang="en">Active learning with few shot learning for crisis management</span>.
+          <span class="venue">CBMI, 2023.</span></summary>
+        <p class="abstract">Les applications concrètes de l'apprentissage automatique demandent d'entraîner rapidement des modèles avec peu
+          d'annotations sur des domaines spécifiques. La gestion de crise en fait partie : extraire des informations utiles de
+          données massives, notamment issues des réseaux sociaux, aide à la décision. Nous étudions si ce problème peut être résolu
+          en combinant une stratégie d'apprentissage actif et le few-shot learning permis par les modèles de langue récents.
+          Le few-shot fondé sur les K plus proches voisins et le Core-set glouton obtiennent les meilleures performances avec très peu
+          de données, mais une stratégie d'apprentissage actif fondée sur le fine-tuning d'un modèle DistilBERT devient la meilleure
+          à mesure que les exemples s'accumulent, tout en restant sous la centaine d'exemples par classe. La méthode few-shot reste
+          toutefois bien moins coûteuse en calcul. Ces résultats sont obtenus sur des données Twitter du jeu de données public CrisisMMD.</p>
+          <a href="https://dl.acm.org/doi/pdf/10.1145/3617233.3617278">Lire l'article</a></p>
+      </details></li>
+      <li><details>
+        <summary><span class="me">M. François</span>, P. Gay, S. Lebeaud, S. Loustau, J. Palafox, F. K. Sow, N. Tirel.
+          <span lang="en">Asynchronous layerwise deep learning with MCMC on low-power devices</span>.
+          <span class="venue">ESAIM: Proceedings and Surveys, vol. 80, 2023.</span></summary>
+        <p class="abstract">Entraînement d'un réseau de neurones léger, réparti sur plusieurs appareils basse consommation,
+          par une optimisation bayésienne asynchrone couche par couche : les poids sont mis à jour par acceptation-rejet,
+          sans rétro-propagation. Les mesures d'énergie montrent que cette version décentralisée consomme moins
+          qu'un entraînement classique sur GPU.
+          <a href="https://doi.org/10.1051/proc/202580088">Lire l'article</a></p>
+      </details></li>
+    </ol>
+    <p class="note">2 articles en cours de soumission ·
+      <a href="https://scholar.google.com/citations?user=Djb5t-IAAAAJ&hl=fr">Google Scholar</a> ·
+      <a href="ref.bib">BibTeX</a></p>
+  </section>
+
+  <section id="enseignement">
+    <h2>Enseignement et vulgarisation</h2>
+
+    <details class="entry" open>
+      <summary class="entry-head">
+        <h3>Introduction au deep learning : vision par ordinateur et NLP</h3>
+        <span class="date">2024</span>
+      </summary>
+      <p class="org">CY Tech, CY Cergy Paris Université</p>
+      <ul>
+        <li>Co-conception et enseignement du cours en dernière année du cycle ingénieur : <span class="hl">36 h, 27 élèves</span>.</li>
+      </ul>
+    </details>
+
+    <details class="entry">
+      <summary class="entry-head">
+        <h3>Vulgarisation scientifique</h3>
+        <span class="date">2025 – 2027</span>
+      </summary>
+      <p class="org">Pint of Science, Nuit européenne des chercheur·e·s, Fête de la science</p>
+      <ul>
+        <li>Conférences grand public sur l'IA et l'environnement à la <a href="https://www.scienceodyssee.fr/f%C3%AAte-de-la-science">Fête de la science</a> 2026.</li>
+        <li>Atelier grand public sur l'IA à la <a href="https://www.scienceodyssee.fr/nuitdelarecherche">Nuit de la recherche</a> 2026.</li>
+        <li>Membre de l'organisation de <a href="https://pintofscience.fr/f">Pint of Science</a> à Pau (2026, 2027).</li> 
+        <li>Conférences grand public sur l'IA et l'environnement Pint of Science 2025.</li>
+      </ul>
+    </details>
+  </section>
+
+  <section id="competences">
+    <h2>Compétences</h2>
+    <p>Compétences en statistiques (tests, échantillonnage, analyse), informatique (déploiement d'applications, collecte de données, container), modélisation (arbres de décision, NLP, computer vision), utilisation des grands modèles génératifs (zero-shot, few-shot, RAG avec des LLMs). À l'aise sur Linux comme sur macOS. Plus de détails dans mon <a href="files/cv-matthieu-francois-fr.pdf">CV (PDF)</a>.</p>
+  </section>
+
+
+  <section id="formation">
+    <h2>Formation</h2>
+    <article class="entry">
+      <div class="entry-head">
+        <h3>Doctorat en informatique</h3>
+        <span class="date">2024 – en cours</span>
+      </div>
+      <p class="org">Université de Pau et des Pays de l'Adour</p>
+      <p>Thèse : <em>Analyse quantitative des oppositions sur les technologies de transition présentes sur les réseaux sociaux</em>.</p>
+    </article>
+    <ul class="compact">
+      <li><span><strong>Master Statistiques et sciences des données</strong> · <span class="org">Université Grenoble Alpes</span></span><span class="date">2018 – 2020</span></li>
+      <li><span><strong>DUT STID puis Licence MIS</strong> · <span class="org">Université Bretagne Sud</span></span><span class="date">2015 – 2018</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Langues</h2>
+    <p>Français (langue maternelle), anglais (courant, C1), espagnol.</p>
+  </section>
+
+  <footer>Mis à jour en décembre 2026.</footer>
+</main>
+</body>
+</html>
