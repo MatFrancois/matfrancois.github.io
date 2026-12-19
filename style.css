@@ -5,6 +5,7 @@
    ========================================================================== */
 
 :root {
+  --frame-gap: clamp(0.6rem, 2vw, 1.5rem);
   --accent: #1d5c63;
   --accent-dark: #14434a;
   --ink: #111;
@@ -53,6 +54,18 @@ main {
 .topbar .lang a { color: var(--muted); text-decoration: none; }
 .topbar .lang a[aria-current="page"] { color: var(--ink); font-weight: 600; }
 .topbar .lang a:hover { color: var(--accent); }
+
+/* ---------- Bannière : photo bord à bord, hauteur limitée ---------------- */
+/* Bordure blanche : une marge autour de la photo, qui ne touche pas les bords. */
+.banner {
+  display: block;
+  width: calc(100% - 2 * var(--frame-gap));
+  margin: var(--frame-gap) auto 0;
+  border-radius: 10px;
+  height: clamp(200px, 30vw, 400px);
+  object-fit: cover;
+  object-position: 70% 12%;  /* garde les sommets en haut et le chemin à droite */
+}
 
 /* ---------- En-tête ------------------------------------------------------- */
 h1 {
@@ -150,18 +163,19 @@ details.entry > :not(summary) { margin-left: var(--indent); }
   display: flex;
   flex-wrap: wrap;
   gap: 0.3rem 1.2rem;
-  margin-top: 1.5rem;
+  margin: -1.75rem 0 2.5rem;  /* juste sous FR · EN, avant le nom */
   font-size: 0.85rem;
 }
 .toc a { color: var(--muted); text-decoration: none; }
 .toc a:hover { color: var(--accent); }
 @media (min-width: 72rem) {
   .toc {
-    position: fixed;
-    top: 6rem;
-    left: calc(50% - 22rem - 10rem);
+    position: sticky;      /* suit le défilement, mais commence sous la bannière */
+    top: 2rem;
+    float: left;
+    width: 9rem;
+    margin: 0 0 0 -11rem;  /* placé dans la marge gauche, sans pousser le texte */
     flex-direction: column;
-    margin: 0;
   }
 }
 section { scroll-margin-top: 1rem; }
@@ -207,6 +221,6 @@ footer {
 
 /* Impression : noir sur blanc, sans la barre du haut. */
 @media print {
-  .topbar, .toc { display: none; }
+  .topbar, .toc, .banner { display: none; }
   body { color: #000; background: #fff; }
 }
